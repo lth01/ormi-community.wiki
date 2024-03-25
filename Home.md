@@ -22,3 +22,6 @@ DONKEY는 흔히 알고 있는 **“임금님 귀는 당나귀 귀”의 신라 
 
 이처럼 **회사에 대해 숨김 없이 얘기할 수 있는 커뮤니티**와, **취준생이 편하게 충고를 받을 수 있는 커뮤니티**를 생각하고 제작하였습니다.
 
+## 🎲Convention 바로가기
+- [자바 컨벤션](https://github.com/lth01/ormi-community/wiki/01-Java-Coding-Convention#java-coding-convention)
+- [기타 컨벤션](https://github.com/lth01/ormi-community/wiki/02-Other-Convention)
