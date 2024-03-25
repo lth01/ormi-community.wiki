@@ -1,4 +1,3 @@
-# ☕Java Coding Convention
 [참조자료](https://github.com/JunHoPark93/google-java-styleguide/blob/master/README.md)
 > 기본적인 자바 코딩 컨벤션은 구글의 컨벤션을 기본으로 한다.
 
