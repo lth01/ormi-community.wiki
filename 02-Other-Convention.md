@@ -23,13 +23,14 @@
 - Task list 기능을 적극 활용한다.
 - 기능에 관련된 Issue라면 Github Project와 PR과 연동하여 진행상황을 공유한다.
 ### Pull Request
-- 제목은 '[#이슈 번호] 변경 사항' 구조로 작성한다.
-- Issue와 연동한다.
+- commit 시 Issue와 연동한 후 PR을 진행한다.
 
 ## 🌞Commit Convention
 
 > 커밋 컨벤션은 아래의 내용을 참고하여 작성한다.
 >
+
+- Commit 시 작성된 Issue와 연결해야 할 시 컨벤션 footer에 이슈를 작성한다.
 
 [Udacity Nanodegree Style Guide](https://udacity.github.io/git-styleguide/)
 
